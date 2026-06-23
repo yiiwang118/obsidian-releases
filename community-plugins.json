@@ -35187,5 +35187,12 @@
     "author": "jack",
     "description": "一键把当前笔记整篇翻译成中文（标题/文件名也翻），生成中文副本。支持 Google/DeepL/LLM 多引擎，不破坏笔记属性。 - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "sany2ng0226-boop/quick-zh"
+  },
+  {
+    "id": "glossa",
+    "name": "Glossa",
+    "author": "yiiwang",
+    "description": "AI sidebar with multi-provider chat, @-context, semantic search, agent mode with approval-gated vault tools, MCP bridge, encrypted keys, and Codex CLI integration. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yiiwang118/obsidian-glossa"
   }
 ]
