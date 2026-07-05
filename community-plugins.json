@@ -35367,7 +35367,7 @@
     "id": "glossa",
     "name": "Glossa",
     "author": "yiiwang",
-    "description": "AI sidebar with multi-provider chat, @-context, semantic search (RAG), agent mode with sandboxed file edits, MCP bridge, encrypted keys, and Codex CLI integration. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Local-first AI sidebar with context chat, note editing, web research, and approval-gated tools.",
     "repo": "yiiwang118/obsidian-glossa"
   },
   {
